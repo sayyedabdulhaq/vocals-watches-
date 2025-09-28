@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vocals Watches</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Roboto Mono', monospace;
+      background-color: #121212;
+      color: #ffffff;
+    }
+    header {
+      text-align: center;
+      padding: 2rem;
+      background-color: #1f1f1f;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.5);
+    }
+    h1 {
+      margin: 0;
+      font-size: 2.5rem;
+      letter-spacing: 2px;
+    }
+    main {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 2rem;
+      padding: 2rem;
+    }
+    .watch-card {
+      background-color: #1f1f1f;
+      border-radius: 10px;
+      width: 220px;
+      padding: 1rem;
+      text-align: center;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.7);
+      transition: transform 0.2s;
+    }
+    .watch-card:hover {
+      transform: scale(1.05);
+    }
+    .watch-image {
+      width: 100%;
+      height: 200px;
+      border-radius: 8px;
+      object-fit: cover;
+    }
+    .watch-title {
+      margin: 0.5rem 0;
+      font-size: 1.2rem;
+      font-weight: bold;
+    }
+    .watch-price {
+      color: #f59e0b;
+      font-size: 1rem;
+      margin-bottom: 0.5rem;
+    }
+    footer {
+      text-align: center;
+      padding: 1rem;
+      background-color: #1f1f1f;
+      margin-top: 2rem;
+      color: #bbbbbb;
+    }
+    .add-button {
+      background-color: #f59e0b;
+      color: #fff;
+      border: none;
+      padding: 8px 12px;
+      border-radius: 5px;
+      cursor: pointer;
+      font-weight: bold;
+      transition: background 0.2s;
+    }
+    .add-button:hover {
+      background-color: #d97706;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Vocals Watches</h1>
+  </header>
+  <main>
+    <div class="watch-card">
+      <img src="https://via.placeholder.com/220x200/ff0000/ffffff?text=Red+Watch" alt="Red Watch" class="watch-image">
+      <div class="watch-title">Red Watch</div>
+      <div class="watch-price">₹999</div>
+      <button class="add-button">Add to Cart</button>
+    </div>
+    <div class="watch-card">
+      <img src="https://via.placeholder.com/220x200/0000ff/ffffff?text=Blue+Watch" alt="Blue Watch" class="watch-image">
+      <div class="watch-title">Blue Watch</div>
+      <div class="watch-price">₹999</div>
+      <button class="add-button">Add to Cart</button>
+    </div>
+    <div class="watch-card">
+      <img src="https://via.placeholder.com/220x200/000000/ffffff?text=Black+Watch" alt="Black Watch" class="watch-image">
+      <div class="watch-title">Black Watch</div>
+      <div class="watch-price">₹999</div>
+      <button class="add-button">Add to Cart</button>
+    </div>
+    <div class="watch-card">
+      <img src="https://via.placeholder.com/220x200/ffffff/000000?text=White+Watch" alt="White Watch" class="watch-image">
+      <div class="watch-title">White Watch</div>
+      <div class="watch-price">₹999</div>
+      <button class="add-button">Add to Cart</button>
+    </div>
+  </main>
+  <footer>
+    &copy; 2025 Vocals Watches. All rights reserved.
+  </footer>
+</body>
+</html>
